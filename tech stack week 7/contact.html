@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeHub | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="homepage.html">
+        <span>
+          ⌂
+        </span>
+        HomeHub
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">
+          Discover
+        </a>
+        <a href="about.html">
+          About
+        </a>
+        <a href="login.html">
+          Log in
+        </a>
+      </nav>
+    </header>
+  <!-- Main page content: a feedback form for this prototype. -->
+    <main class="section split contact-page">
+      <div>
+        <p class="eyebrow">
+          CONTACT
+        </p>
+        <h1>
+          Help us make HomeHub more useful
+        </h1>
+        <p>
+          Send feedback about this prototype. It will be confirmed on this page and is not sent anywhere.
+        </p>
+      </div>
+      <form id="contact-form" class="card-form" novalidate>
+        <label>
+          Name
+          <input required>
+        </label>
+        <label>
+          Email
+          <input type="email" required>
+        </label>
+        <label>
+          Message
+          <textarea required minlength="15">
+          </textarea>
+        </label>
+        <button class="button">
+          Send feedback
+        </button>
+        <p id="contact-status" class="form-message" aria-live="polite">
+        </p>
+      </form>
+    </main>
+    <script src="app.js">
+    </script>
+  </body>
+</html>

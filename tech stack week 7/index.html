@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HomeHub - practical home improvement ideas from a helpful community." />
+    <title>HomeHub | Practical projects, shared knowledge</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Keyboard users can bypass repeated navigation and jump straight to the page content. -->
+    <a class="skip-link" href="#main-content">
+      Skip to main content
+    </a>
+    <!-- Site-wide header: brand, responsive menu button and primary navigation links. -->
+    <header class="site-header">
+      <a class="brand" href="homepage.html" aria-label="HomeHub home">
+        <span aria-hidden="true">
+          ⌂
+        </span>
+        HomeHub
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">
+          Discover
+        </a>
+        <a href="#community">
+          Community
+        </a>
+        <a href="#guidance">
+          Safety
+        </a>
+        <a href="about.html">
+          About
+        </a>
+        <a href="contact.html">
+          Contact
+        </a>
+        <a href="login.html">
+          Log in
+        </a>
+      </nav>
+    </header>
+    <main id="main-content">
+      <!-- Project discovery: JavaScript populates the project grid and updates it using these controls. -->
+      <section id="discover" class="section" aria-labelledby="discover-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              DISCOVER
+            </p>
+            <h2 id="discover-heading">
+              Find your next small win
+            </h2>
+          </div>
+          <button class="text-button" id="clear-filters" type="button">
+            Clear filters
+          </button>
+        </div>
+        <div class="controls" aria-label="Project controls">
+          <label>
+            Search projects
+            <input id="search-input" type="search" placeholder="e.g. shelves, paint, garden" />
+          </label>
+          <label>
+            Category
+            <select id="category-filter">
+              <option value="all">
+                All categories
+              </option>
+              <option>
+                DIY
+              </option>
+              <option>
+                Decor
+              </option>
+              <option>
+                Garden
+              </option>
+              <option>
+                Maintenance
+              </option>
+              <option>
+                Kitchen
+              </option>
+              <option>
+                Bathroom
+              </option>
+              <option>
+                Storage
+              </option>
+              <option>
+                Energy saving
+              </option>
+              <option>
+                Cleaning
+              </option>
+              <option>
+                Accessibility
+              </option>
+            </select>
+          </label>
+          <label>
+            Difficulty
+            <select id="difficulty-filter">
+              <option value="all">
+                Any difficulty
+              </option>
+              <option>
+                Beginner
+              </option>
+              <option>
+                Intermediate
+              </option>
+            </select>
+          </label>
+          <label>
+            Sort by
+            <select id="sort-select">
+              <option value="popular">
+                Most helpful
+              </option>
+              <option value="cost-low">
+                Lowest cost
+              </option>
+              <option value="time-short">
+                Quickest first
+              </option>
+            </select>
+          </label>
+        </div>
+        <p id="results-summary" class="results-summary" aria-live="polite">
+        </p>
+        <div id="project-grid" class="project-grid">
+        </div>
+      </section>
+      <!-- Rule-based personalisation: the selected interest changes the recommendation message. -->
+      <section id="recommendations" class="section tint" aria-labelledby="recommendations-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              FOR YOU
+            </p>
+            <h2 id="recommendations-heading">
+              Personalised project ideas
+            </h2>
+          </div>
+        </div>
+        <form id="preference-form" class="preference-form">
+          <label>
+            Choose an interest
+            <select id="interest-select">
+              <option value="budget">
+                Save money
+              </option>
+              <option value="garden">
+                Improve my garden
+              </option>
+              <option value="comfort">
+                Make rooms cosy
+              </option>
+            </select>
+          </label>
+          <button class="button button-small">
+            Update ideas
+          </button>
+        </form>
+        <p id="recommendation-text" aria-live="polite">
+          Tell us what matters to you for a tailored suggestion.
+        </p>
+      </section>
+      <!-- Community area: both the answer form and tip form give simulated, browser-session feedback. -->
+      <section id="community" class="section split" aria-labelledby="community-heading">
+        <div>
+          <p class="eyebrow">
+            COMMUNITY
+          </p>
+          <h2 id="community-heading">
+            Ask, share and learn
+          </h2>
+          <p>
+            HomeHub keeps useful local knowledge easy to find. These interactions are simulated in your browser and are not permanently stored.
+          </p>
+          <article class="question-card">
+            <h3>
+              How do I stop a cold draught around a front door?
+            </h3>
+            <p>
+              <strong>
+                4 answers
+              </strong>
+              · asked by Priya
+            </p>
+            <div id="answers">
+              <p class="answer">
+                <strong>
+                  Sam:
+                </strong>
+                Start with self-adhesive weatherstrip, then check the threshold seal.
+              </p>
+            </div>
+            <form id="answer-form">
+              <label for="answer-input">
+                Add a helpful answer
+              </label>
+              <div class="inline-form">
+                <input id="answer-input" required minlength="10" placeholder="Share a practical suggestion" />
+                <button class="button button-small">
+                  Post answer
+                </button>
+              </div>
+            </form>
+          </article>
+        </div>
+        <div>
+          <form id="tip-form" class="card-form" novalidate>
+            <p class="eyebrow">
+              SHARE A TIP
+            </p>
+            <h2>
+              What worked for you?
+            </h2>
+            <label for="tip-title">
+              Title
+              <input id="tip-title" required minlength="6" />
+            </label>
+            <label for="tip-category">
+              Category
+              <select id="tip-category">
+                <option>
+                  DIY
+                </option>
+                <option>
+                  Decor
+                </option>
+                <option>
+                  Garden
+                </option>
+                <option>
+                  Maintenance
+                </option>
+                <option>
+                  Kitchen
+                </option>
+                <option>
+                  Bathroom
+                </option>
+                <option>
+                  Storage
+                </option>
+                <option>
+                  Energy saving
+                </option>
+                <option>
+                  Cleaning
+                </option>
+                <option>
+                  Accessibility
+                </option>
+              </select>
+            </label>
+            <label for="tip-body">
+              Your tip
+              <textarea id="tip-body" required minlength="20">
+              </textarea>
+            </label>
+            <button class="button">
+              Post tip
+            </button>
+            <p id="tip-message" class="form-message" aria-live="polite">
+            </p>
+          </form>
+          <div id="tip-results" aria-live="polite">
+          </div>
+        </div>
+      </section>
+      <!-- Accessible range input controls how much of the before image is visible. -->
+      <section class="section" aria-labelledby="comparison-heading">
+        <p class="eyebrow">
+          BEFORE AND AFTER
+        </p>
+        <h2 id="comparison-heading">
+          A calmer hallway for £68
+        </h2>
+        <div class="comparison" id="comparison">
+          <img src="website images/after.jpg" alt="Bright hallway after a simple refresh" />
+          <div class="comparison-before">
+            <img src="website images/before.jpg" alt="Hallway before its refresh" />
+          </div>
+          <input id="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Reveal before image" />
+          <span class="comparison-label before-label">
+            Before
+          </span>
+          <span class="comparison-label after-label">
+            After
+          </span>
+        </div>
+      </section>
+      <!-- Dedicated safety guidance fulfils the requirement to separate DIY advice from specialist work. -->
+      <section id="guidance" class="section tint" aria-labelledby="guidance-heading">
+        <p class="eyebrow">
+          SAFETY FIRST
+        </p>
+        <h2 id="guidance-heading">
+          Know when to call a professional
+        </h2>
+        <div class="guidance-grid">
+          <article>
+            <h3>
+              Gas and electrics
+            </h3>
+            <p>
+              Do not attempt work on gas systems or fixed electrical installations. Use an appropriately qualified professional.
+            </p>
+          </article>
+          <article>
+            <h3>
+              Structural changes
+            </h3>
+            <p>
+              Get expert advice before removing walls, altering roof structures or making changes that could affect building safety.
+            </p>
+          </article>
+          <article>
+            <h3>
+              Plan safer DIY
+            </h3>
+            <p>
+              Read product instructions, use protective equipment and stop if a task becomes unclear or unsafe.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="contact" class="section split" aria-labelledby="contact-heading">
+        <div>
+          <p class="eyebrow">
+            CONTACT
+          </p>
+          <h2 id="contact-heading">
+            Help us make HomeHub more useful
+          </h2>
+          <p>
+            Have feedback about the prototype? Send a message and we’ll show a confirmation on this page.
+          </p>
+        </div>
+        <form id="contact-form" class="card-form" novalidate>
+          <label for="contact-name">
+            Name
+            <input id="contact-name" required />
+          </label>
+          <label for="contact-email">
+            Email
+            <input id="contact-email" type="email" required />
+          </label>
+          <label for="contact-message">
+            Message
+            <textarea id="contact-message" required minlength="15">
+            </textarea>
+          </label>
+          <button class="button">
+            Send feedback
+          </button>
+          <p id="contact-status" class="form-message" aria-live="polite">
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>
+        HomeHub prototype · Built with mock data for COM4113.
+      </p>
+      <a class="text-button" href="profile.html">
+        View sample profile
+      </a>
+    </footer>
+    <!-- Native dialog element used by JavaScript for the optional project preview. -->
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <button class="close-dialog" aria-label="Close project details">
+        ×
+      </button>
+      <div id="dialog-content">
+      </div>
+    </dialog>
+    <!-- This live region displays short confirmation messages after user actions. -->
+    <div id="toast" role="status" aria-live="polite">
+    </div>
+    <script src="app.js">
+    </script>
+  </body>
+</html>

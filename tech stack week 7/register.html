@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeHub | Register</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="homepage.html">
+        <span>
+          ⌂
+        </span>
+        HomeHub
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">
+          Discover
+        </a>
+        <a href="login.html">
+          Log in
+        </a>
+      </nav>
+    </header>
+  <!-- Main page content: the demo account registration form. -->
+    <main class="auth-shell">
+      <aside class="auth-aside">
+        <span class="auth-mark" aria-hidden="true">⌂</span>
+        <p class="eyebrow">MAKE YOURSELF AT HOME</p>
+        <h2>Your next idea<br>starts here.</h2>
+        <p>Join a community of makers turning everyday spaces into something special.</p>
+        <div class="auth-note"><span aria-hidden="true">✦</span><span>Discover. Make. Share.</span></div>
+      </aside>
+      <form class="card-form demo-auth-form auth-form" novalidate>
+        <div class="auth-heading">
+        <p class="eyebrow">
+          CREATE ACCOUNT
+        </p>
+        <h1>
+          Join HomeHub
+        </h1>
+        <p class="auth-intro">Create your free account and get inspired.</p>
+        </div>
+        <label for="register-name">
+          Display name
+          <input id="register-name" name="name" placeholder="How should we call you?" autocomplete="name" required minlength="3">
+        </label>
+        <label for="register-email">
+          Email
+          <input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+        <label for="register-password">
+          Password
+          <input id="register-password" name="password" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+        </label>
+        <label for="register-confirm-password">
+          Confirm password
+          <input id="register-confirm-password" class="confirm-password" name="confirm-password" type="password" placeholder="Enter your password again" minlength="8" autocomplete="new-password" required>
+        </label>
+        <button class="button auth-submit" type="submit">
+          Create account
+        </button>
+        <p class="form-message" aria-live="polite">
+        </p>
+        <p>
+          Already a member?
+          <a href="login.html">
+            Log in
+          </a>
+          .
+        </p>
+      </form>
+    </main>
+    <script src="app.js">
+    </script>
+  </body>
+</html>

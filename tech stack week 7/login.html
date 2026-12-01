@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeHub | Log in</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="homepage.html">
+        <span>
+          ⌂
+        </span>
+        HomeHub
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">
+          Discover
+        </a>
+        <a href="register.html">
+          Register
+        </a>
+      </nav>
+    </header>
+  <!-- Main page content: the demo sign-in form. -->
+    <main class="auth-shell">
+      <aside class="auth-aside">
+        <span class="auth-mark" aria-hidden="true">⌂</span>
+        <p class="eyebrow">A HOME THAT FEELS LIKE YOU</p>
+        <h2>Small changes.<br>More you.</h2>
+        <p>Find practical ideas, share your progress, and make every corner feel more like home.</p>
+        <div class="auth-note"><span aria-hidden="true">✦</span><span>Good ideas make great homes.</span></div>
+      </aside>
+      <form class="card-form demo-auth-form auth-form" novalidate>
+        <div class="auth-heading">
+        <p class="eyebrow">
+          MEMBER ACCESS
+        </p>
+        <h1>
+          Welcome back
+        </h1>
+        <p class="auth-intro">Pick up where your next home project begins.</p>
+        </div>
+        <label for="login-email">
+          Email
+          <input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+        <label for="login-password">
+          Password
+          <input id="login-password" name="password" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="current-password" required>
+        </label>
+        <button class="button auth-submit" type="submit">
+          Log in
+        </button>
+        <p class="form-message" aria-live="polite">
+        </p>
+        <p>
+          New to HomeHub?
+          <a href="register.html">
+            Create an account
+          </a>
+          .
+        </p>
+      </form>
+    </main>
+    <script src="app.js">
+    </script>
+  </body>
+</html>
